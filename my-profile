@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .card {
+      max-width: 500px;
+      margin: auto;
+      padding: 30px;
+      background: #1e293b;
+      border-radius: 20px;
+    }
+    h1 { color: #60a5fa; }
+    p { line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>สวัสดีครับ!</h1>
+    <h2>ธนโชติ กอนแห้ว</h2>
+    <p>ยินดีต้อนรับสู่เว็บไซต์แนะนำตัวของผม</p>
+    <h3>เกี่ยวกับฉัน</h3>
+    <p>ผมเป็นนักศึกษาที่ชอบเรียนรู้สิ่งใหม่ ๆ</p>
+    <h3>งานอดิเรก</h3>
+    <p>ฟังเพลง เล่นเกม และออกกำลังกาย</p>
+    <h3>เป้าหมายของฉัน</h3>
+    <p>พัฒนาตัวเองและเรียนรู้สิ่งใหม่ ๆ อยู่เสมอ</p>
+  </div>
+</body>
+</html>
